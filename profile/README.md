@@ -8,6 +8,6 @@ A video editor for Mac that works with your AI agent. Record your screen and cam
 
 [See NamiCut in action](https://namicut.tech)
 
-### [Nami](https://github.com/mrdainami/nami)
+---
 
-An open-source desktop workspace for running AI agents side by side.
+<sub>Previous project · <a href="https://github.com/mrdainami/nami">Nami</a></sub>
