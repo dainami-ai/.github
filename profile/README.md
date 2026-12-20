@@ -4,6 +4,10 @@ We build AI tools for creators and teams.
 
 ### [NamiCut](https://namicut.tech)
 
-Record your screen, camera and microphone on Mac. Cut video by editing the transcript, leave notes on a frame for your AI agent and review the result before you export.
+A video editor for Mac that works with your AI agent. Record your screen and camera, cut footage by editing the transcript, or mark a frame and tell your agent what to change.
 
-[Visit Dainami AI](https://dainami.ai)
+[See NamiCut in action](https://namicut.tech)
+
+### [Nami](https://github.com/mrdainami/nami)
+
+A desktop workspace for running multiple AI agents side by side. We’re winding down active development. The source code will stay public for anyone who wants to use it or build on it.
