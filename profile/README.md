@@ -1,6 +1,6 @@
 # Dainami AI
 
-We build AI tools for creators and teams.
+We build AI tools for businesses, creators and teams.
 
 ### [NamiCut](https://namicut.tech)
 
