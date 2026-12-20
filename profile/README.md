@@ -10,4 +10,4 @@ A video editor for Mac that works with your AI agent. Record your screen and cam
 
 ### [Nami](https://github.com/mrdainami/nami)
 
-A desktop workspace for running multiple AI agents side by side. We’re winding down active development. The source code will stay public for anyone who wants to use it or build on it.
+An open-source desktop workspace for running AI agents side by side.
