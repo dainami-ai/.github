@@ -1,12 +1,12 @@
 # Dainami AI
 
-We build AI tools for businesses, creators and teams.
+[Calvin Hia](https://github.com/mrdainami) founded Dainami AI to build tools for creators and teams.
 
-### [NamiCut](https://namicut.tech)
+## [NamiCut](https://github.com/dainami-ai/namicut)
 
-A video editor for Mac that works with your AI agent. Record your screen and camera, cut footage by editing the transcript, or mark a frame and tell your agent what to change.
+An open-source video editor and screen recorder for Mac and Windows, created by Calvin. Record a walkthrough, cut a sentence from the transcript or ask an AI agent to add captions. You can refine every edit on the same timeline.
 
-[See NamiCut in action](https://namicut.tech)
+[Download NamiCut](https://namicut.tech) · [Read the docs](https://namicut.tech/docs) · [Watch the Library guide](https://namicut.tech/library)
 
 ---
 
